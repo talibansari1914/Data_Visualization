@@ -119,7 +119,7 @@ It represents continuous skill development rather than a finalized production pr
 
 ---
 ## Author
-**Abbu Talib Ansari**
+**Abbu Talib Ansari**<br>
 GitHub:https://github.com//talibansari1914//Data_Visualization
 
 ⭐ This repository documents consistent practice in data visualization using Python, supported by proper data analysis with NumPy and Pandas.
